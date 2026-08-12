@@ -18,11 +18,16 @@ This repository contains exercises and projects from a 100 days of learning Pyth
    ```bash
    git clone https://github.com/rahulkumar0023/100_days_of_learning_python.git
    ```
-2. Create a virtual environment and install dependencies (if any).
+2. Create a virtual environment and install dependencies (if any):
+   ```bash
+   python -m venv .venv
+   source .venv/bin/activate  # or .venv\Scripts\activate on Windows
+   pip install -r requirements.txt  # if requirements.txt exists
+   ```
 
 ## Usage
 
-Add usage examples, scripts to run, or sample commands here.
+Open the notebooks or run the example scripts for each day. Add README files inside language/project folders with specific run instructions where necessary.
 
 ## Contributing
 
